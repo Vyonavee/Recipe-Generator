@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom global styles */
+body {
+  @apply bg-gradient-to-br from-yellow-50 via-red-50 to-green-50 min-h-screen text-gray-900;
+  font-family: 'Poppins', sans-serif;
+}
